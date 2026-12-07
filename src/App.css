@@ -215,6 +215,21 @@ body {
   gap: 55px;
 }
 
+
+/* Плавные эффекты для карточек */
+.feature-card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 35px rgba(48, 91, 150, 0.12);
+  border-color: rgba(91, 132, 220, 0.25);
+}
+
 .feature-card span {
   color: #286093;
   font-size: 16px;
